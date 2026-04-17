@@ -1,0 +1,222 @@
+dashboard_title: Product Category - Rework Report
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: b36fae16-94a2-48a1-a539-7589737093c0
+position:
+  CHART-explore-170-1:
+    children: []
+    id: CHART-explore-170-1
+    meta:
+      chartId: 170
+      height: 50
+      sliceName: 'Rework : Design Category %'
+      uuid: 3c7b622a-5f1c-47ad-9f83-28bf06b6811a
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-xL1lqDhEebRCj7t7pFVlI
+    type: CHART
+  CHART-explore-171-1:
+    children: []
+    id: CHART-explore-171-1
+    meta:
+      chartId: 171
+      height: 50
+      sliceName: Qc Rework Detailed Info
+      uuid: ebf7ea44-fdc6-4c60-ab7a-03c8c06c3c48
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-xL1lqDhEebRCj7t7pFVlI
+    type: CHART
+  CHART-explore-172-1:
+    children: []
+    id: CHART-explore-172-1
+    meta:
+      chartId: 172
+      height: 50
+      sliceName: Total Quantity / Rework of category
+      uuid: 7c23eb4d-6fb9-4def-bf5f-9abc2d298c89
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-xL1lqDhEebRCj7t7pFVlI
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-xL1lqDhEebRCj7t7pFVlI
+    - ROW-Xi9pG-xao6QiuGxxc37GY
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: Product Category - Rework Report
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-Xi9pG-xao6QiuGxxc37GY:
+    children:
+    - CHART-explore-171-1
+    id: ROW-Xi9pG-xao6QiuGxxc37GY
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-xL1lqDhEebRCj7t7pFVlI:
+    children:
+    - CHART-explore-170-1
+    - CHART-explore-172-1
+    id: ROW-xL1lqDhEebRCj7t7pFVlI
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  color_scheme_domain: []
+  shared_label_colors: []
+  map_label_colors:
+    rework: '#1FA8C9'
+    rejected: '#454E7C'
+  label_colors: {}
+  native_filter_configuration:
+  - id: NATIVE_FILTER-EnsPtTJL9iNlXQ_Qfu0Ka
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    name: Category
+    filterType: filter_select
+    targets:
+    - column:
+        name: BOdSfx
+      datasetUuid: 5c08296a-2a7f-44d4-aa2c-af6f67e867c4
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    type: NATIVE_FILTER
+    description: ''
+    chartsInScope:
+    - 170
+    - 171
+    - 172
+    tabsInScope: []
+  - id: NATIVE_FILTER-9gs5gOd1a61RRiJlGMVpj
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    name: Process
+    filterType: filter_select
+    targets:
+    - column:
+        name: BOpLoc
+      datasetUuid: 5c08296a-2a7f-44d4-aa2c-af6f67e867c4
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    type: NATIVE_FILTER
+    description: ''
+    chartsInScope:
+    - 170
+    - 171
+    - 172
+    tabsInScope: []
+  - id: NATIVE_FILTER-TMBM86u8UYyrHDhDIuy5e
+    controlValues:
+      enableEmptyFilter: false
+    name: Date
+    filterType: filter_timecolumn
+    targets:
+    - datasetUuid: 5c08296a-2a7f-44d4-aa2c-af6f67e867c4
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    type: NATIVE_FILTER
+    description: ''
+    chartsInScope:
+    - 170
+    - 171
+    - 172
+    tabsInScope: []
+  chart_configuration:
+    '170':
+      id: 170
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 171
+        - 172
+    '171':
+      id: 171
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 170
+        - 172
+    '172':
+      id: 172
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 170
+        - 171
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 170
+    - 171
+    - 172
+  color_scheme: ''
+  refresh_frequency: 0
+  expanded_slices: {}
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+theme_uuid: null
+version: 1.0.0

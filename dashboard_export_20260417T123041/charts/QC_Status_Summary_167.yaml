@@ -1,0 +1,64 @@
+slice_name: QC Status Summary
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 35__table
+  viz_type: pie
+  slice_id: 167
+  groupby:
+  - Status
+  metric:
+    aggregate: SUM
+    column:
+      advanced_data_type: null
+      changed_on: '2026-04-15T05:26:24.649526'
+      column_name: BQty
+      created_on: '2026-04-15T05:26:24.219754'
+      description: null
+      expression: ''
+      extra: null
+      filterable: true
+      groupby: true
+      id: 905
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: DOUBLE
+      type_generic: 0
+      uuid: 82609c61-eb8f-40b8-950f-0bec4755a901
+      verbose_name: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: SUM(BQty)
+    optionName: metric_i8occyvuq8n_fod7hutxq2i
+    sqlExpression: null
+  adhoc_filters: []
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: supersetColors
+  show_labels_threshold: 5
+  threshold_for_other: 0
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  label_type: key
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: false
+  show_total: false
+  outerRadius: 70
+  donut: false
+  innerRadius: 30
+  extra_form_data: {}
+  dashboards:
+  - 16
+query_context: '{"datasource":{"id":35,"type":"table"},"force":false,"queries":[{"filters":[],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["Status"],"metrics":[{"aggregate":"SUM","column":{"advanced_data_type":null,"changed_on":"2026-04-15T05:26:24.649526","column_name":"BQty","created_on":"2026-04-15T05:26:24.219754","description":null,"expression":"","extra":null,"filterable":true,"groupby":true,"id":905,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"DOUBLE","type_generic":0,"uuid":"82609c61-eb8f-40b8-950f-0bec4755a901","verbose_name":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_i8occyvuq8n_fod7hutxq2i","sqlExpression":null}],"orderby":[[{"aggregate":"SUM","column":{"advanced_data_type":null,"changed_on":"2026-04-15T05:26:24.649526","column_name":"BQty","created_on":"2026-04-15T05:26:24.219754","description":null,"expression":"","extra":null,"filterable":true,"groupby":true,"id":905,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"DOUBLE","type_generic":0,"uuid":"82609c61-eb8f-40b8-950f-0bec4755a901","verbose_name":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_i8occyvuq8n_fod7hutxq2i","sqlExpression":null},false]],"annotation_layers":[],"row_limit":100,"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[{"operation":"contribution","options":{"columns":["SUM(BQty)"],"rename_columns":["SUM(BQty)__contribution"]}}]}],"form_data":{"datasource":"35__table","viz_type":"pie","slice_id":167,"groupby":["Status"],"metric":{"aggregate":"SUM","column":{"advanced_data_type":null,"changed_on":"2026-04-15T05:26:24.649526","column_name":"BQty","created_on":"2026-04-15T05:26:24.219754","description":null,"expression":"","extra":null,"filterable":true,"groupby":true,"id":905,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"DOUBLE","type_generic":0,"uuid":"82609c61-eb8f-40b8-950f-0bec4755a901","verbose_name":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_i8occyvuq8n_fod7hutxq2i","sqlExpression":null},"adhoc_filters":[],"row_limit":100,"sort_by_metric":true,"color_scheme":"supersetColors","show_labels_threshold":5,"threshold_for_other":0,"show_legend":true,"legendType":"scroll","legendOrientation":"top","label_type":"key","number_format":"SMART_NUMBER","date_format":"smart_date","show_labels":true,"labels_outside":true,"label_line":false,"show_total":false,"outerRadius":70,"donut":false,"innerRadius":30,"extra_form_data":{},"dashboards":[16],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 6bf1a5f2-5c1a-464d-acbc-65b0ed757b63
+version: 1.0.0
+dataset_uuid: 7e16fc1c-51fd-405f-8338-8845059dc983

@@ -1,0 +1,292 @@
+dashboard_title: QC Summary
+description: null
+css: "/* 1. GLOBAL BEAUTIFICATION: Clean rounded corners, no borders */\n.dashboard-component-chart-holder\
+  \ {\n    border-radius: 8px !important;\n    box-shadow: 0 2px 8px rgba(0,0,0,0.08)\
+  \ !important;\n    border: none !important;\n}\n\n/* 2. TOTAL ACCEPTED: Solid, richer\
+  \ green */\n.chart-container-10, div[data-test-chart-id=\"164\"] {\n    background-color:\
+  \ #c3e6cb !important; \n}\n\n/* 3. TOTAL REWORKED: Solid, richer yellow/gold */\n\
+  .chart-container-11, div[data-test-chart-id=\"165\"] {\n    background-color: #ffeeba\
+  \ !important; \n}\n\n/* 4. TOTAL REJECTED: Solid, richer red */\n.chart-container-12,\
+  \ div[data-test-chart-id=\"166\"] {\n    background-color: #f5c6cb !important; \n\
+  }\n\n/* 5. BIG NUMBERS: Make the numbers bolder, tighter, and darker */\n.header-line\
+  \ {\n    font-weight: 800 !important;\n    letter-spacing: -1px !important;\n  \
+  \  color: #1a202c !important; \n}\n\n/* 6. TITLES: Make the 'Total Quantity' labels\
+  \ uppercase, smaller, and muted */\n.subheader-line {\n    text-transform: uppercase\
+  \ !important;\n    font-size: 12px !important;\n    font-weight: 600 !important;\n\
+  \    color: #718096 !important;\n    letter-spacing: 1px !important;\n}\n\n/* 7.\
+  \ DASHBOARD BACKGROUND: Slight off-white background so the white cards pop */\n\
+  .dashboard-content {\n    background-color: #f7fafc !important; \n}"
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: 04db70bb-0777-44e5-85a6-3cc34fadd5e5
+position:
+  CHART-explore-162-1:
+    children: []
+    id: CHART-explore-162-1
+    meta:
+      chartId: 162
+      height: 18
+      sliceName: Total Quantity
+      uuid: e73ff40f-7b27-4757-bd8d-c847b8b1b49e
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-zdjeiFsdCYEaqLLAa8U3G
+    type: CHART
+  CHART-explore-163-1:
+    children: []
+    id: CHART-explore-163-1
+    meta:
+      chartId: 163
+      height: 31
+      sliceName: QC Productivity Report
+      uuid: f1bb3cf5-46d6-40e1-96bb-054f53991c99
+      width: 9
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW--YaxHPJ9FmVN1TtElc1_x
+    type: CHART
+  CHART-explore-164-1:
+    children: []
+    id: CHART-explore-164-1
+    meta:
+      chartId: 164
+      height: 18
+      sliceName: Total Accepted
+      uuid: 29f89364-4c44-45fb-b43c-6f53e4a8a244
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-zdjeiFsdCYEaqLLAa8U3G
+    type: CHART
+  CHART-explore-165-1:
+    children: []
+    id: CHART-explore-165-1
+    meta:
+      chartId: 165
+      height: 18
+      sliceName: Total Reworked
+      uuid: b9e67268-ab5f-45d5-b148-62938431288f
+      width: 2
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-zdjeiFsdCYEaqLLAa8U3G
+    type: CHART
+  CHART-explore-166-1:
+    children: []
+    id: CHART-explore-166-1
+    meta:
+      chartId: 166
+      height: 18
+      sliceName: Total Rejected
+      uuid: b8e06dec-0353-43c2-b8b0-89336d1f3856
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-zdjeiFsdCYEaqLLAa8U3G
+    type: CHART
+  CHART-explore-167-1:
+    children: []
+    id: CHART-explore-167-1
+    meta:
+      chartId: 167
+      height: 31
+      sliceName: QC Status Summary
+      uuid: 6bf1a5f2-5c1a-464d-acbc-65b0ed757b63
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW--YaxHPJ9FmVN1TtElc1_x
+    type: CHART
+  CHART-explore-188-1:
+    children: []
+    id: CHART-explore-188-1
+    meta:
+      chartId: 188
+      height: 50
+      sliceName: Quantity by Iteration
+      uuid: 1348f893-9db5-4723-9735-b301ba4d4ba8
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-SE5utbMpoag6MMOY3htrk
+    type: CHART
+  CHART-explore-189-1:
+    children: []
+    id: CHART-explore-189-1
+    meta:
+      chartId: 189
+      height: 50
+      sliceName: Check Iteration Summary
+      uuid: 72b02ed5-480d-4ac4-9b26-2717c04ab081
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-SE5utbMpoag6MMOY3htrk
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-zdjeiFsdCYEaqLLAa8U3G
+    - ROW--YaxHPJ9FmVN1TtElc1_x
+    - ROW-SE5utbMpoag6MMOY3htrk
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: QC Summary
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW--YaxHPJ9FmVN1TtElc1_x:
+    children:
+    - CHART-explore-167-1
+    - CHART-explore-163-1
+    id: ROW--YaxHPJ9FmVN1TtElc1_x
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-SE5utbMpoag6MMOY3htrk:
+    children:
+    - CHART-explore-188-1
+    - CHART-explore-189-1
+    id: ROW-SE5utbMpoag6MMOY3htrk
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-zdjeiFsdCYEaqLLAa8U3G:
+    children:
+    - CHART-explore-162-1
+    - CHART-explore-164-1
+    - CHART-explore-165-1
+    - CHART-explore-166-1
+    id: ROW-zdjeiFsdCYEaqLLAa8U3G
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  label_colors:
+    approved: '#28a745'
+    rejected: '#dc3545'
+    rework: '#ffc107'
+  chart_configuration:
+    '163':
+      id: 163
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 162
+        - 164
+        - 165
+        - 166
+        - 167
+        - 188
+        - 189
+    '167':
+      id: 167
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 162
+        - 163
+        - 164
+        - 165
+        - 166
+        - 188
+        - 189
+    '188':
+      id: 188
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 162
+        - 163
+        - 164
+        - 165
+        - 166
+        - 167
+        - 189
+    '189':
+      id: 189
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 162
+        - 163
+        - 164
+        - 165
+        - 166
+        - 167
+        - 188
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 162
+    - 163
+    - 164
+    - 165
+    - 166
+    - 167
+    - 188
+    - 189
+  color_scheme: ''
+  refresh_frequency: 30
+  expanded_slices: {}
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+  color_scheme_domain: []
+  shared_label_colors: []
+  map_label_colors: {}
+  native_filter_configuration:
+  - id: NATIVE_FILTER-mKP6Y3bKlBe4h8Fe3akD-
+    controlValues:
+      enableEmptyFilter: false
+    name: Date
+    filterType: filter_time
+    targets:
+    - {}
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    type: NATIVE_FILTER
+    description: ''
+theme_uuid: null
+version: 1.0.0

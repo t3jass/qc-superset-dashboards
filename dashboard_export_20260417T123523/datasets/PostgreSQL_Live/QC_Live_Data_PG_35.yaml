@@ -1,0 +1,275 @@
+table_name: QC_Live_Data_PG
+main_dttm_col: BOpDt
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: ig-kra
+schema: public
+sql: "SELECT \n    w.\"WqId\" AS id,\n    w.\"QcTime\"::timestamp AS \"BOpDt\",\n\
+  \    DATE_TRUNC('day', w.\"QcTime\"::timestamp) AS \"DailyDate\",\n    w.\"FullBagNo\"\
+  \ AS \"BagNo\",\n    w.\"Qty\" AS \"BOPqty\",\n    0 AS \"BOPptQty\",\n    w.\"\
+  Qty\" AS \"BQty\",\n    w.\"ToLoc\" AS \"BOpnDesc\", \n    w.\"FromLoc\" AS \"BLoc\"\
+  ,\n    b.\"BOpnLoc\" AS \"BOpnLoc\", \n    w.\"DesignCode\" AS \"DesignCode\",\n\
+  \    w.\"DesignCat\" AS \"BOdSfx\",\n    o.\"OmCmCd\" AS \"CustomerNo\",\n    c.\"\
+  CmName\" AS \"CustomerName\",\n    e.\"EmpName\" AS \"QcWorkerName\",\n    w.\"\
+  Status\" AS \"Status\",\n    w.\"WorkerId\" AS \"EmpCd\",\n    (ROW_NUMBER() OVER(PARTITION\
+  \ BY w.\"FullBagNo\" ORDER BY w.\"QcTime\"::timestamp) - 1) AS \"Iteration_Count\"\
+  ,\n    COALESCE(NULLIF(TRIM(w.\"Col15\"::text), ''), NULLIF(TRIM(w.\"Col16\"::text),\
+  \ ''), NULLIF(TRIM(w.\"Col17\"::text), ''), 'NO REASON LOGGED') AS \"Reason\"\n\
+  FROM public.\"WrkQc_Raw\" w\nLEFT JOIN public.\"Bag_Raw\" b \n  ON w.\"FullBagNo\"\
+  \ = CONCAT(b.\"BCoCd\", '/', b.\"BYy\", '/', b.\"BChr\", '/', b.\"BNo\")\nLEFT JOIN\
+  \ public.\"OrdMst_Raw\" o ON b.\"BOmIdNo\" = o.\"OmIdNo\"\nLEFT JOIN public.\"CustMst_Raw\"\
+  \ c ON o.\"OmCmCd\" = c.\"CmCd\"\nLEFT JOIN public.\"EmpMst_Raw\" e ON w.\"WorkerId\"\
+  \ = e.\"EmPCd\"::text"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 7e16fc1c-51fd-405f-8338-8845059dc983
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+columns:
+- column_name: BOpDt
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BOPqty
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BQty
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: DailyDate
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BOpnDesc
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BOPptQty
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BOpnLoc
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BLoc
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BagNo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: BOdSfx
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: DesignCode
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: Iteration_Count
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: EmpCd
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: CustomerName
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: CustomerNo
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: QcWorkerName
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: Reason
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: Status
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: 07a8d9d6-5770-4da8-a29f-5c6877bd1af1

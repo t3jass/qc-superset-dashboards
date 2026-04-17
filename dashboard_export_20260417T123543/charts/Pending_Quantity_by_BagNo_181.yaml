@@ -1,0 +1,58 @@
+slice_name: Pending Quantity by BagNo
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 35__table
+  viz_type: table
+  slice_id: 181
+  query_mode: raw
+  groupby: []
+  temporal_columns_lookup:
+    BOpDt: true
+    DailyDate: true
+  all_columns:
+  - BagNo
+  - BOpnDesc
+  - BQty
+  - BOPptQty
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_9hffmlerxc_554m26xd3yn
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: BOpDt
+  order_by_cols: []
+  order_desc: true
+  server_pagination: false
+  server_page_length: 10
+  row_limit: 10000
+  percent_metric_calculation: row_limit
+  show_totals: false
+  table_timestamp_format: smart_date
+  include_search: false
+  allow_rearrange_columns: false
+  allow_render_html: true
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 21
+query_context: '{"datasource":{"id":35,"type":"table"},"force":false,"queries":[{"filters":[{"col":"BOpDt","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["BagNo","BOpnDesc","BQty","BOPptQty"],"orderby":[],"annotation_layers":[],"row_limit":10000,"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[],"time_offsets":[]}],"form_data":{"datasource":"35__table","viz_type":"table","slice_id":181,"query_mode":"raw","groupby":[],"temporal_columns_lookup":{"BOpDt":true,"DailyDate":true},"all_columns":["BagNo","BOpnDesc","BQty","BOPptQty"],"percent_metrics":[],"adhoc_filters":[{"clause":"WHERE","comparator":"No
+  filter","datasourceWarning":false,"expressionType":"SIMPLE","filterOptionName":"filter_9hffmlerxc_554m26xd3yn","isExtra":false,"isNew":false,"operator":"TEMPORAL_RANGE","sqlExpression":null,"subject":"BOpDt"}],"order_by_cols":[],"order_desc":true,"server_pagination":false,"server_page_length":10,"row_limit":10000,"percent_metric_calculation":"row_limit","show_totals":false,"table_timestamp_format":"smart_date","include_search":false,"allow_rearrange_columns":false,"allow_render_html":true,"show_cell_bars":true,"align_pn":false,"color_pn":true,"comparison_color_enabled":false,"comparison_color_scheme":"Green","comparison_type":"values","extra_form_data":{},"dashboards":[21],"force":false,"result_format":"json","result_type":"full","include_time":false},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: c658028f-4aa2-475b-bee0-f28534ea81eb
+version: 1.0.0
+dataset_uuid: 7e16fc1c-51fd-405f-8338-8845059dc983

@@ -1,0 +1,90 @@
+slice_name: 'Rework : Design Category %'
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 35__table
+  viz_type: echarts_timeseries_bar
+  slice_id: 170
+  x_axis: BOdSfx
+  xAxisForceCategorical: false
+  x_axis_sort_asc: true
+  metrics:
+  - expressionType: SQL
+    sqlExpression: (SUM(CASE WHEN "Status" = 'rework' THEN "BQty" ELSE 0 END) / SUM("BQty"))
+      * 100
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Rework %
+    optionName: metric_wkrxb7q8mpm_w24bqlz5h3l
+  groupby: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: BOpDt
+  group_others_when_limit_reached: false
+  order_desc: true
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  orientation: vertical
+  x_axis_title: ''
+  x_axis_title_margin: 15
+  y_axis_title: ''
+  y_axis_title_margin: 30
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: false
+  color_scheme: supersetColors
+  time_shift_color: true
+  show_value: false
+  only_total: true
+  percentage_threshold: 0
+  minorTicks: false
+  zoomable: false
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  y_axis_format: ',.2f'
+  logAxis: false
+  minorSplitLine: false
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  truncateXAxis: true
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 18
+query_context: '{"datasource":{"id":35,"type":"table"},"force":false,"queries":[{"filters":[{"col":"BOpDt","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":[{"columnType":"BASE_AXIS","sqlExpression":"BOdSfx","label":"BOdSfx","expressionType":"SQL","isColumnReference":true}],"metrics":[{"expressionType":"SQL","sqlExpression":"(SUM(CASE
+  WHEN \"Status\" = ''rework'' THEN \"BQty\" ELSE 0 END) / SUM(\"BQty\")) * 100","column":null,"aggregate":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Rework
+  %","optionName":"metric_wkrxb7q8mpm_w24bqlz5h3l"}],"orderby":[[{"expressionType":"SQL","sqlExpression":"(SUM(CASE
+  WHEN \"Status\" = ''rework'' THEN \"BQty\" ELSE 0 END) / SUM(\"BQty\")) * 100","column":null,"aggregate":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Rework
+  %","optionName":"metric_wkrxb7q8mpm_w24bqlz5h3l"},false]],"annotation_layers":[],"row_limit":10000,"series_columns":[],"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"time_offsets":[],"post_processing":[{"operation":"pivot","options":{"index":["BOdSfx"],"columns":[],"aggregates":{"Rework
+  %":{"operator":"mean"}},"drop_missing_columns":false}},{"operation":"flatten"}]}],"form_data":{"datasource":"35__table","viz_type":"echarts_timeseries_bar","slice_id":170,"x_axis":"BOdSfx","xAxisForceCategorical":false,"x_axis_sort_asc":true,"metrics":[{"expressionType":"SQL","sqlExpression":"(SUM(CASE
+  WHEN \"Status\" = ''rework'' THEN \"BQty\" ELSE 0 END) / SUM(\"BQty\")) * 100","column":null,"aggregate":null,"datasourceWarning":false,"hasCustomLabel":true,"label":"Rework
+  %","optionName":"metric_wkrxb7q8mpm_w24bqlz5h3l"}],"groupby":[],"adhoc_filters":[{"clause":"WHERE","comparator":"No
+  filter","expressionType":"SIMPLE","operator":"TEMPORAL_RANGE","subject":"BOpDt"}],"group_others_when_limit_reached":false,"order_desc":true,"row_limit":10000,"truncate_metric":true,"show_empty_columns":true,"comparison_type":"values","annotation_layers":[],"forecastEnabled":false,"forecastPeriods":10,"forecastInterval":0.8,"orientation":"vertical","x_axis_title":"","x_axis_title_margin":15,"y_axis_title":"","y_axis_title_margin":30,"y_axis_title_position":"Left","sort_series_type":"sum","sort_series_ascending":false,"color_scheme":"supersetColors","time_shift_color":true,"show_value":false,"only_total":true,"percentage_threshold":0,"minorTicks":false,"zoomable":false,"show_legend":true,"legendType":"scroll","legendOrientation":"top","x_axis_time_format":"smart_date","xAxisLabelRotation":0,"xAxisLabelInterval":"auto","y_axis_format":",.2f","logAxis":false,"minorSplitLine":false,"truncateYAxis":false,"y_axis_bounds":[null,null],"truncateXAxis":true,"rich_tooltip":true,"showTooltipTotal":true,"showTooltipPercentage":false,"tooltipSortByMetric":false,"tooltipTimeFormat":"smart_date","extra_form_data":{},"dashboards":[18],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 3c7b622a-5f1c-47ad-9f83-28bf06b6811a
+version: 1.0.0
+dataset_uuid: 7e16fc1c-51fd-405f-8338-8845059dc983

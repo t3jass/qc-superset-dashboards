@@ -1,0 +1,63 @@
+slice_name: Total Rejected
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 35__table
+  viz_type: big_number_total
+  slice_id: 166
+  metric:
+    aggregate: SUM
+    column:
+      advanced_data_type: null
+      changed_on: '2026-04-15T05:26:24.649526'
+      column_name: BQty
+      created_on: '2026-04-15T05:26:24.219754'
+      description: null
+      expression: ''
+      extra: null
+      filterable: true
+      groupby: true
+      id: 905
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: DOUBLE
+      type_generic: 0
+      uuid: 82609c61-eb8f-40b8-950f-0bec4755a901
+      verbose_name: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: SUM(BQty)
+    optionName: metric_yxgr398oisq_jvc9snc2acd
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: rejected
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_6hxugq37igw_jg4wzzs2ui
+    isExtra: false
+    isNew: false
+    operator: ==
+    operatorId: EQUALS
+    sqlExpression: null
+    subject: Status
+  header_font_size: 0.4
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  metric_name_font_size: 0.15
+  y_axis_format: ',d'
+  time_format: smart_date
+  force_timestamp_formatting: false
+  conditional_formatting: []
+  extra_form_data: {}
+  dashboards:
+  - 16
+query_context: '{"datasource":{"id":35,"type":"table"},"force":false,"queries":[{"filters":[{"col":"Status","op":"==","val":"rejected"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":[],"metrics":[{"aggregate":"SUM","column":{"advanced_data_type":null,"changed_on":"2026-04-15T05:26:24.649526","column_name":"BQty","created_on":"2026-04-15T05:26:24.219754","description":null,"expression":"","extra":null,"filterable":true,"groupby":true,"id":905,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"DOUBLE","type_generic":0,"uuid":"82609c61-eb8f-40b8-950f-0bec4755a901","verbose_name":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_yxgr398oisq_jvc9snc2acd","sqlExpression":null}],"annotation_layers":[],"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"35__table","viz_type":"big_number_total","slice_id":166,"metric":{"aggregate":"SUM","column":{"advanced_data_type":null,"changed_on":"2026-04-15T05:26:24.649526","column_name":"BQty","created_on":"2026-04-15T05:26:24.219754","description":null,"expression":"","extra":null,"filterable":true,"groupby":true,"id":905,"is_active":true,"is_dttm":false,"python_date_format":null,"type":"DOUBLE","type_generic":0,"uuid":"82609c61-eb8f-40b8-950f-0bec4755a901","verbose_name":null},"datasourceWarning":false,"expressionType":"SIMPLE","hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_yxgr398oisq_jvc9snc2acd","sqlExpression":null},"adhoc_filters":[{"clause":"WHERE","comparator":"rejected","datasourceWarning":false,"expressionType":"SIMPLE","filterOptionName":"filter_6hxugq37igw_jg4wzzs2ui","isExtra":false,"isNew":false,"operator":"==","operatorId":"EQUALS","sqlExpression":null,"subject":"Status"}],"header_font_size":0.4,"subtitle_font_size":0.15,"show_metric_name":false,"metric_name_font_size":0.15,"y_axis_format":",d","time_format":"smart_date","force_timestamp_formatting":false,"conditional_formatting":[],"extra_form_data":{},"dashboards":[16],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: b8e06dec-0353-43c2-b8b0-89336d1f3856
+version: 1.0.0
+dataset_uuid: 7e16fc1c-51fd-405f-8338-8845059dc983

@@ -1,0 +1,75 @@
+slice_name: Quantity by Iteration
+description: null
+certified_by: null
+certification_details: null
+viz_type: pivot_table_v2
+params:
+  datasource: 35__table
+  viz_type: pivot_table_v2
+  groupbyColumns:
+  - Status
+  groupbyRows:
+  - Iteration_Count
+  time_grain_sqla: P1D
+  temporal_columns_lookup:
+    BOpDt: true
+    DailyDate: true
+  metrics:
+  - expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: BQty
+      description: null
+      expression: ''
+      filterable: true
+      groupby: true
+      id: 1022
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: FLOAT
+      type_generic: 0
+      uuid: 87d9ae11-7286-4b7c-a053-0a90ccdbf498
+      verbose_name: null
+      warning_markdown: null
+    aggregate: SUM
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: false
+    label: SUM(BQty)
+    optionName: metric_6zxjwy36qpd_nay23301wgn
+  metricsLayout: COLUMNS
+  adhoc_filters:
+  - clause: WHERE
+    subject: BOpDt
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 10000
+  order_desc: true
+  aggregateFunction: Sum
+  rowTotals: false
+  rowSubTotals: false
+  colTotals: false
+  colSubTotals: false
+  transposePivot: false
+  combineMetric: false
+  valueFormat: SMART_NUMBER
+  date_format: smart_date
+  rowOrder: key_a_to_z
+  colOrder: key_a_to_z
+  rowSubtotalPosition: false
+  colSubtotalPosition: false
+  allow_render_html: true
+  extra_form_data: {}
+  dashboards:
+  - 16
+query_context: '{"datasource":{"id":35,"type":"table"},"force":false,"queries":[{"filters":[{"col":"BOpDt","op":"TEMPORAL_RANGE","val":"No
+  filter"}],"extras":{"time_grain_sqla":"P1D","having":"","where":""},"applied_time_extras":{},"columns":["Status","Iteration_Count"],"metrics":[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"BQty","description":null,"expression":"","filterable":true,"groupby":true,"id":1022,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"FLOAT","type_generic":0,"uuid":"87d9ae11-7286-4b7c-a053-0a90ccdbf498","verbose_name":null,"warning_markdown":null},"aggregate":"SUM","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_6zxjwy36qpd_nay23301wgn"}],"orderby":[[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"BQty","description":null,"expression":"","filterable":true,"groupby":true,"id":1022,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"FLOAT","type_generic":0,"uuid":"87d9ae11-7286-4b7c-a053-0a90ccdbf498","verbose_name":null,"warning_markdown":null},"aggregate":"SUM","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_6zxjwy36qpd_nay23301wgn"},false]],"annotation_layers":[],"row_limit":10000,"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{}}],"form_data":{"datasource":"35__table","viz_type":"pivot_table_v2","groupbyColumns":["Status"],"groupbyRows":["Iteration_Count"],"time_grain_sqla":"P1D","temporal_columns_lookup":{"BOpDt":true,"DailyDate":true},"metrics":[{"expressionType":"SIMPLE","column":{"advanced_data_type":null,"certification_details":null,"certified_by":null,"column_name":"BQty","description":null,"expression":"","filterable":true,"groupby":true,"id":1022,"is_certified":false,"is_dttm":false,"python_date_format":null,"type":"FLOAT","type_generic":0,"uuid":"87d9ae11-7286-4b7c-a053-0a90ccdbf498","verbose_name":null,"warning_markdown":null},"aggregate":"SUM","sqlExpression":null,"datasourceWarning":false,"hasCustomLabel":false,"label":"SUM(BQty)","optionName":"metric_6zxjwy36qpd_nay23301wgn"}],"metricsLayout":"COLUMNS","adhoc_filters":[{"clause":"WHERE","subject":"BOpDt","operator":"TEMPORAL_RANGE","comparator":"No
+  filter","expressionType":"SIMPLE"}],"row_limit":10000,"order_desc":true,"aggregateFunction":"Sum","rowTotals":false,"rowSubTotals":false,"colTotals":false,"colSubTotals":false,"transposePivot":false,"combineMetric":false,"valueFormat":"SMART_NUMBER","date_format":"smart_date","rowOrder":"key_a_to_z","colOrder":"key_a_to_z","rowSubtotalPosition":false,"colSubtotalPosition":false,"allow_render_html":true,"extra_form_data":{},"dashboards":[16],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: 1348f893-9db5-4723-9735-b301ba4d4ba8
+version: 1.0.0
+dataset_uuid: 7e16fc1c-51fd-405f-8338-8845059dc983

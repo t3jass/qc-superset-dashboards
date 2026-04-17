@@ -1,0 +1,66 @@
+slice_name: Qc Rework Detailed Info
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 35__table
+  viz_type: table
+  slice_id: 171
+  query_mode: raw
+  groupby: []
+  temporal_columns_lookup: {}
+  all_columns:
+  - Status
+  - CustomerNo
+  - BOdSfx
+  - BQty
+  - BOpnDesc
+  - BOpDt
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_lruauzna617_zm1xegmpvfs
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: BOpDt
+  - clause: WHERE
+    comparator: rework
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_txqr9jp6ky_nyaj97xc4tp
+    isExtra: false
+    isNew: false
+    operator: ==
+    operatorId: EQUALS
+    sqlExpression: null
+    subject: Status
+  order_by_cols: []
+  server_pagination: false
+  row_limit: 10000
+  table_timestamp_format: smart_date
+  include_search: true
+  allow_rearrange_columns: false
+  allow_render_html: true
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  conditional_formatting: []
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 18
+query_context: '{"datasource":{"id":35,"type":"table"},"force":false,"queries":[{"filters":[{"col":"BOpDt","op":"TEMPORAL_RANGE","val":"No
+  filter"},{"col":"Status","op":"==","val":"rework"}],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["Status","CustomerNo","BOdSfx","BQty","BOpnDesc","BOpDt"],"orderby":[],"annotation_layers":[],"row_limit":10000,"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[],"time_offsets":[]}],"form_data":{"datasource":"35__table","viz_type":"table","slice_id":171,"query_mode":"raw","groupby":[],"temporal_columns_lookup":{},"all_columns":["Status","CustomerNo","BOdSfx","BQty","BOpnDesc","BOpDt"],"percent_metrics":[],"adhoc_filters":[{"clause":"WHERE","comparator":"No
+  filter","datasourceWarning":false,"expressionType":"SIMPLE","filterOptionName":"filter_lruauzna617_zm1xegmpvfs","isExtra":false,"isNew":false,"operator":"TEMPORAL_RANGE","sqlExpression":null,"subject":"BOpDt"},{"clause":"WHERE","comparator":"rework","datasourceWarning":false,"expressionType":"SIMPLE","filterOptionName":"filter_txqr9jp6ky_nyaj97xc4tp","isExtra":false,"isNew":false,"operator":"==","operatorId":"EQUALS","sqlExpression":null,"subject":"Status"}],"order_by_cols":[],"server_pagination":false,"row_limit":10000,"table_timestamp_format":"smart_date","include_search":true,"allow_rearrange_columns":false,"allow_render_html":true,"show_cell_bars":true,"align_pn":false,"color_pn":true,"comparison_color_enabled":false,"comparison_color_scheme":"Green","conditional_formatting":[],"comparison_type":"values","extra_form_data":{},"dashboards":[18],"force":false,"result_format":"json","result_type":"full","include_time":false},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: ebf7ea44-fdc6-4c60-ab7a-03c8c06c3c48
+version: 1.0.0
+dataset_uuid: 7e16fc1c-51fd-405f-8338-8845059dc983
